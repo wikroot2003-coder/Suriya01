@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>รายละเอียดที่เที่ยว | Surin Travel</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <nav>
+    <div class="container nav-con">
+      <a class="logo" href="index.html#home">
+        <span>Surin<span class="text-primary">Travel</span></span>
+      </a>
+
+      <ul class="menu">
+        <li><a href="index.html#home">หน้าหลัก</a></li>
+        <li><a href="index.html#places">ที่เที่ยว</a></li>
+        <li><a href="index.html#gallery">แกลเลอรี</a></li>
+        <li><a href="index.html#footer" class="btn-nav">ติดต่อเรา</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section-gray detail-page">
+    <div class="container">
+      <div class="detail-grid" id="detailContent" data-reveal>
+        <div class="detail-media">
+          <div class="detail-slider">
+            <input type="radio" name="detailGallery" id="dg1" checked>
+            <input type="radio" name="detailGallery" id="dg2">
+            <input type="radio" name="detailGallery" id="dg3">
+            <input type="radio" name="detailGallery" id="dg4">
+
+            <div class="detail-slides">
+              <div class="detail-slide"><img id="detailImage1" src="" alt=""></div>
+              <div class="detail-slide"><img id="detailImage2" src="" alt=""></div>
+              <div class="detail-slide"><img id="detailImage3" src="" alt=""></div>
+              <div class="detail-slide"><img id="detailImage4" src="" alt=""></div>
+            </div>
+
+            <div class="detail-arrows a1">
+              <label class="prev" for="dg4" aria-label="รูปก่อนหน้า">&#10094;</label>
+              <label class="next" for="dg2" aria-label="รูปถัดไป">&#10095;</label>
+            </div>
+            <div class="detail-arrows a2">
+              <label class="prev" for="dg1" aria-label="รูปก่อนหน้า">&#10094;</label>
+              <label class="next" for="dg3" aria-label="รูปถัดไป">&#10095;</label>
+            </div>
+            <div class="detail-arrows a3">
+              <label class="prev" for="dg2" aria-label="รูปก่อนหน้า">&#10094;</label>
+              <label class="next" for="dg4" aria-label="รูปถัดไป">&#10095;</label>
+            </div>
+            <div class="detail-arrows a4">
+              <label class="prev" for="dg3" aria-label="รูปก่อนหน้า">&#10094;</label>
+              <label class="next" for="dg1" aria-label="รูปถัดไป">&#10095;</label>
+            </div>
+
+            <div class="detail-nav">
+              <label for="dg1" aria-label="รูปที่ 1"></label>
+              <label for="dg2" aria-label="รูปที่ 2"></label>
+              <label for="dg3" aria-label="รูปที่ 3"></label>
+              <label for="dg4" aria-label="รูปที่ 4"></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-info">
+          <span class="badge-capsule">ที่เที่ยวแนะนำ</span>
+          <h1 id="detailTitle">รายละเอียดสถานที่</h1>
+          <div class="detail-meta" id="detailMeta"></div>
+          <p class="detail-desc" id="detailDesc"></p>
+          <div class="detail-tags" id="detailTags"></div>
+
+          <div class="detail-actions">
+            <a class="btn-outline" href="index.html#places">ย้อนกลับ</a>
+            <button class="btn-primary" id="detailAddBtn">เพิ่มเข้าแพลน</button>
+            <a class="btn-primary" id="detailMap" target="_blank" rel="noreferrer">เปิดใน Google Maps</a>
+          </div>
+
+          <div class="detail-note">
+            *แนะนำตรวจเวลาเปิด-ปิด/ประกาศล่าสุดก่อนเดินทาง
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-empty" id="detailNotFound" hidden>
+        <h3>ไม่พบสถานที่นี้</h3>
+        <p class="subtitle">ลิงก์อาจไม่ถูกต้อง หรือสถานที่ถูกลบออกจากรายการ</p>
+        <a class="btn-primary" href="index.html#places">กลับไปหน้า ที่เที่ยวแนะนำ</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-con">
+        <div class="brand">
+          <h3>Surin<span class="text-primary">Travel</span></h3>
+          <p>เว็บท่องเที่ยวจังหวัดสุรินทร์ (Static) — HTML/CSS/JS ไม่มี Backend</p>
+        </div>
+        <div class="links">
+          <h4>เมนูลัด</h4>
+          <a href="index.html#places">ที่เที่ยว</a>
+          <a href="index.html#gallery">รูปภาพ</a>
+        </div>
+        <div class="contact">
+          <h4>ติดต่อ</h4>
+          <p>Line: @surin.travel</p>
+          <p>IG: surin.travel</p>
+          <p>โทร: 0X-XXX-XXXX</p>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Surin Travel. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="places.js"></script>
+  <script src="detail.js"></script>
+</body>
+</html>

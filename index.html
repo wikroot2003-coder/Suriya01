@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surin Travel — เที่ยวสุรินทร์วิถีธรรมชาติ</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <nav>
+    <div class="container nav-con">
+      <a class="logo" href="#home">
+        <span>Surin<span class="text-primary">Travel</span></span>
+      </a>
+
+      <ul class="menu">
+        <li><a href="#home">หน้าหลัก</a></li>
+        <li><a href="#places">ที่เที่ยว</a></li>
+        <li><a href="#gallery">แกลเลอรี</a></li>
+        <li><a href="#footer" class="btn-nav">ติดต่อเรา</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container hero-con">
+      <div class="hero-text" data-reveal>
+        <span class="badge-capsule">&#127807; เที่ยวสุรินทร์สายกรีน</span>
+        <h1>ช้าง • ปราสาทขอม • ผ้าไหม<br><span class="text-gradient">ทริปสั้น ๆ แต่ครบ</span></h1>
+        <div class="hero-btns">
+          <a href="#places" class="btn-primary">ดูที่เที่ยวแนะนำ</a>
+          <a href="#gallery" class="btn-outline">ดูแกลเลอรี</a>
+        </div>
+
+        <div class="stats-row">
+          <div><b>10+</b><small>จุดเช็คอิน</small></div>
+          <div><b>100%</b><small>วัฒนธรรม & ธรรมชาติ</small></div>
+          <div><b>3</b><small>หมวดที่เที่ยว</small></div>
+        </div>
+      </div>
+
+      <div class="hero-img" data-reveal>
+        <div class="img-blobs">
+          <img src="images/ทะเลสาบทุ่งกุลา/27b565b0-142f-11eb-ab84-d705c02e81b2_original.jpg" alt="ธรรมชาติสุรินทร์">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-gray" id="places">
+    <div class="container">
+      <div class="section-header center">
+        <h2>ที่เที่ยวแนะนำ (สุรินทร์)</h2>
+        <p>ค้นหา + ตัวกรอง + คลิกการ์ดเพื่อดูรายละเอียด</p>
+      </div>
+
+      <div class="toolbar" data-reveal>
+        <div class="searchbox">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="searchInput" type="search" placeholder="ค้นหา เช่น ช้าง, ปราสาท, ธรรมชาติ..." />
+        </div>
+        <div class="filterbar" id="filterBar"></div>
+      </div>
+
+      <div class="places-grid" id="placesGrid" data-reveal></div>
+    </div>
+  </section>
+
+  <section class="section-white" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <h2>บรรยากาศที่คุณจะหลงรัก</h2>
+        <p>มุมถ่ายรูปสวย ๆ ทั้งวัฒนธรรมและธรรมชาติ</p>
+      </div>
+
+      <div class="slider-wrapper" data-reveal>
+        <div class="slider">
+          <input type="radio" name="gal" id="g1" checked>
+          <input type="radio" name="gal" id="g2">
+          <input type="radio" name="gal" id="g3">
+
+          <div class="slides">
+            <div class="slide">
+              <img src="images/ผามะนาว/ปกผามะนาว.png" alt="ช้าง">
+              <div class="caption">ผามะนาว</div>
+            </div>
+            <div class="slide">
+              <img src="images/ทะเลสาบทุ่งกุลา/maxresdefault.jpg" alt="อ่างเก็บน้ำ">
+              <div class="caption">ทะเลสาบทุ่งกุลา</div>
+            </div>
+            <div class="slide">
+              <img src="images/วนอุทยานแห่งชาติพนมสวาย/ปกวนอุทยานพนมสวาย.png" alt="อ่างเก็บน้ำ">
+              <div class="caption">วนอุทยานแห่งชาติพนมสวาย</div>
+            </div>
+          </div>
+
+          <div class="slider-nav">
+            <label for="g1" aria-label="ไปสไลด์ 1"></label>
+            <label for="g2" aria-label="ไปสไลด์ 2"></label>
+            <label for="g3" aria-label="ไปสไลด์ 3"></label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white" id="tips">
+    <div class="container split-con">
+      <div class="split-text" data-reveal>
+        <h2>อยากให้เว็บดู “ท่องเที่ยวจริง” มากขึ้น?</h2>
+        <p>
+          เพิ่มบทความสั้น ๆ (กินอะไร/เดินทางยังไง/ฤดูกาล) และใส่รูปจริงของสุรินทร์
+          จะช่วยให้เว็บดูมีเรื่องเล่ามากขึ้น
+        </p>
+        <ul class="split-list">
+          <li>เพิ่มหน้า “บทความ” 3–5 เรื่อง</li>
+          <li>ฝังแผนที่ Google Maps เฉพาะจุดสำคัญ</li>
+          <li>ใส่รีวิวหรือคำแนะนำสั้น ๆ ในการ์ด</li>
+        </ul>
+        <div class="split-actions">
+          <a href="#places" class="btn-primary">กลับไปดูที่เที่ยว</a>
+        </div>
+      </div>
+
+      <div class="split-img" data-reveal>
+        <img src="images/ผามะนาว/ปกผามะนาว.png" alt="บรรยากาศท่องเที่ยว">
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-con">
+        <div class="brand">
+          <h3>Surin<span class="text-primary">Travel</span></h3>
+          <p>เว็บท่องเที่ยวจังหวัดสุรินทร์ (Static) — HTML/CSS/JS ไม่มี Backend</p>
+        </div>
+        <div class="links">
+          <h4>เมนูลัด</h4>
+          <a href="#places">ที่เที่ยว</a>
+          <a href="#gallery">รูปภาพ</a>
+        </div>
+        <div class="contact">
+          <h4>ติดต่อ</h4>
+          <p>Line: @surin.travel</p>
+          <p>IG: surin.travel</p>
+          <p>โทร: 0X-XXX-XXXX</p>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Surin Travel. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="places.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
